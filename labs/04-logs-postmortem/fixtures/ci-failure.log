@@ -1,0 +1,5 @@
+2026-01-12T09:02:11Z INFO checkout completed
+2026-01-12T09:02:13Z INFO dependency install started
+2026-01-12T09:02:48Z ERROR npm ci exited with code 1
+2026-01-12T09:02:48Z ERROR lockfile does not satisfy package.json
+2026-01-12T09:02:49Z INFO job marked failed
