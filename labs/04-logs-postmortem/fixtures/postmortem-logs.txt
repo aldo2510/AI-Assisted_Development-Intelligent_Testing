@@ -1,0 +1,6 @@
+2026-01-12T08:57:02Z INFO release started version=1.4.2
+2026-01-12T08:58:41Z INFO deployment completed replicas=3
+2026-01-12T09:01:04Z WARN readiness probe failures observed
+2026-01-12T09:03:29Z INFO rollout paused by operator
+2026-01-12T09:05:10Z INFO previous ReplicaSet scaled up
+# Synthetic training fixtures; not evidence from a real system.
