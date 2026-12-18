@@ -41,7 +41,7 @@
 ## Preparación rápida
 
 ```bash
-git clone https://github.com/aldo2510/AI-Assisted_Development_-_Intelligent_Testing.git
+git clone https://github.com/aldo2510/AI-Assisted_Development-Intelligent_Testing.git
 cd AI-Assisted_Development_-_Intelligent_Testing
 npm ci
 npm test
